@@ -1,0 +1,22 @@
+services:
+  todo:
+    build: ./todo
+    image: todo-service:latest
+    container_name: todo_service
+    ports:
+      - "8000:80"
+    volumes:
+      - todo_data:/app/data
+
+  shorturl:
+    build: ./shorturl
+    image: shorturl-service:latest
+    container_name: shorturl_service
+    ports:
+      - "8001:80"
+    volumes:
+      - shorturl_data:/app/data
+
+volumes:
+  todo_data:
+  shorturl_data:

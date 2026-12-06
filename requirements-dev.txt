@@ -1,0 +1,7 @@
+# Зависимости для локальной разработки и тестов (см. Makefile).
+# httpx <0.28 обязателен: starlette 0.38 из fastapi 0.115 ещё передаёт app=
+# в httpx.Client, что удалено в httpx 0.28+.
+pytest==9.2.0
+httpx==0.27.2
+requests==2.34.2
+mypy==2.4.1
